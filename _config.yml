@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Muhammad Ehsan ul Haq
-title: ML Researcher
+title: AI Architect & Tech Lead · Agentic Systems
 email: ehsanulhaq18@gmail.com
 website: ehsan1997.github.io
 
@@ -17,156 +17,159 @@ darkmode: false
 # Social links
 twitter_username: EhsanBinEjaz
 github_username:  Ehsan1997
-# stackoverflow_username: "00000001"
-# dribbble_username: jekyll
-# facebook_username: jekyll
-# flickr_username: jekyll
-# instagram_username: jameswgrant
 linkedin_username: ehsansonofejaz
-# xing_username: jekyll
-# pinterest_username: jekyll
-# youtube_username: globalmtb
-# googleplus_username: +jekyll
-# orcid_username: 0000-0000-0000-0000
 
 # Additional icon links
 additional_links:
 - title: Medium Blogs
   icon: fas fa-blog
   url: https://medium.com/@ehsanulhaq18
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&m=free)
-#   url: Link url (eg. https://google.com)
-
-# Google Analytics and Tag Manager
-# Using more than one of these may cause issues with reporting
-# gtm: "GTM-0000000"
-# gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
 
 # About Section
-# about_title: About Me
 about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
-  Hi, my name's Ehsan and I'm a Machine Learning Researcher. I have applied Deep Learning in areas including but not limited to High Energy Physics, Molecule Generation, Aerial Imaging and Medical Imaging.
+  Hi, I'm Ehsan, an AI Architect and Tech Lead who builds agentic AI products. I've worked in applied AI since 2017. For the last four years I've owned AI products end to end at startups: QLU.ai's agentic executive-search platform, which I helped build from a 6-person team, and multi-agent conversational systems at Onengine.ai. Today I'm Red Buffer's first combined AI and Full-Stack Tech Lead.
 
-  I am most skilled in: <mark>Deep Learning</mark> and <mark>Computer Vision</mark>
+  I build with Claude Code every day and hold all five Anthropic Claude certifications, including Claude Certified Architect – Professional.
+
+  I am most skilled in: <mark>Agentic Systems</mark> <mark>LLM Evals & Guardrails</mark> <mark>RAG & Semantic Search</mark> <mark>AI Architecture</mark>
 
 content:
-  - title: Projects # Title for the section
+  - title: Experience # Title for the section
+    layout: list # Type of content section (list/text)
+    content:
+      - layout: left
+        title: Red Buffer
+        sub_title: Tech Lead (L6), AI + Full-Stack
+        caption: Oct 2026 – Present
+        quote: >
+          First tech lead in Red Buffer's new combined AI and full-stack track.
+        description: | # this will include new lines to allow paragraphs
+          I own technical design and delivery for LLM and agent features and the web stack around them, built on <mark>LangChain</mark>, <mark>TypeScript</mark>, <mark>React</mark>, <mark>Node</mark> and <mark>PostgreSQL</mark>. I also drive an agentic coding workflow on <mark>Claude Code</mark>.
+
+      - layout: left
+        title: Independent AI Architect & Consultant
+        sub_title: Part-time, including Toptal
+        caption: Nov 2024 – Present
+        quote: >
+          Senior engagements in agentic systems, RAG, evaluation and model serving.
+        description: | # this will include new lines to allow paragraphs
+          - Vetted into Toptal's global network as an AI Architect (2026).
+          - **QLU.ai** (Head of AI Research engagement, 2025 – 2026): set research direction for LLMs, RLHF, generative search, evaluation and AI infrastructure cost.
+          - **Veraqor** (2024 – 2025): solution design for natural-language querying over operational data and for industrial vision.
+          - Advised teams running agents in production on MCP tool integration, guardrails, evals and observability.
+
+      - layout: left
+        title: Onengine.ai
+        sub_title: NLP Engineer
+        caption: Feb 2024 – 2026
+        quote: >
+          Multi-agent conversational systems.
+        description: | # this will include new lines to allow paragraphs
+          I architected and delivered multi-agent conversational systems with trust and safety controls and live-call intelligence, as production services integrated with <mark>Twilio</mark> and ejabberd messaging. I also built a full-stack app for dispatchers to manage daily call recordings and their statuses.
+
+      - layout: left
+        title: QLU.ai
+        link: qlu.ai
+        sub_title: Applied DL Engineer → AI Tech Lead → Head of AI
+        caption: Mar 2022 – Feb 2024
+        quote: >
+          Joined as one of 6 people; promoted twice to Head of AI as the company grew past 120.
+        description: | # this will include new lines to allow paragraphs
+          I built QLU's executive-search platform from scratch: models, serving APIs, hybrid <mark>Elasticsearch</mark> and vector retrieval, evaluation, observability and cloud infrastructure. I then evolved it into an agentic, LLM-powered product with conversational search, guarded so that agents stay on task and can't perform dangerous operations. The platform became core product infrastructure and supported a USD 5M+ commercial outcome.
+
+      - layout: left
+        title: MachVIS Lab
+        sub_title: Deep Learning Researcher
+        caption: 2019 – 2022
+        description: | # this will include new lines to allow paragraphs
+          Real-time video analytics and multi-channel face recognition, running as continuous inference pipelines with dashboards.
+
+      - layout: left
+        title: Google Summer of Code · CERN / ML4SCI
+        link: ml4sci.org
+        sub_title: Deep Learning Researcher
+        caption: 2021
+        description: | # this will include new lines to allow paragraphs
+          Applied normalizing flows to Large Hadron Collider data for background modelling and anomaly detection.
+
+      - layout: left
+        title: Freelance · Drug Discovery
+        sub_title: Machine Learning Researcher
+        caption: 2021 – 2022
+        description: | # this will include new lines to allow paragraphs
+          Designed a novel CNN-VAE and attention seq2seq architecture for controlled molecule generation.
+
+      - layout: left
+        title: Graduate Research Complex, SEECS – NUST
+        sub_title: Deep Learning Researcher
+        caption: 2017 – 2019
+        description: | # this will include new lines to allow paragraphs
+          Biometrics and computer vision research, published in <em>Sensors</em> (2020).
+
+  - title: Certifications
+    layout: text
+    content: | # this will include new lines to allow paragraphs
+      - **Anthropic — all five Claude certifications (Nov 2026):** Claude Certified Architect – Professional, Architect – Foundations, Developer – Professional, Developer – Foundations, Associate – Foundations
+      - **Toptal** — vetted AI Architect (2026)
+      - Coursera Deep Learning Specialization (2019) · Udacity Nanodegrees in Deep Learning and Edge AI for IoT (2020, scholarship recipient)
+
+  - title: Research Projects # Title for the section
     layout: list # Type of content section (list/text)
     content:
       - layout: top-middle
         title: Anomaly Detection With Normalizing Flows
         link: github.com/Ehsan1997/NormalizingFlows_HEP
-        # link_text: Project Website
         additional_links:
           - title:  Ehsan1997/NormalizingFlows_HEP
             icon: fab fa-github
             url: https://github.com/ML4SCI/MLBender/tree/main/Anomaly_Detection_with_Normalizing_Flows_Muhammad_Ehsan_ul_Haq
-          # - title:  Github page for project (eg. sproogen/modern-resume-theme)
-          #   icon: fab fa-github
-          #   url: Link to project (eg. sproogen.github.io/modern-resume-theme)
         quote: >
-          Using Deep Generative Modelling to detect Anomalies in data coming from Large Hadron Collider. 
+          Using Deep Generative Modelling to detect Anomalies in data coming from Large Hadron Collider.
         description: | # this will include new lines to allow paragraphs
-          This project was created using <mark>Pytorch</mark>. It implements Masked AutoRegressive Flows model for modelling the data distribution of events from LHC. The project allows for sampling new data points from the distribution as well as inferring whether a data point belongs to the background or signal (anomaly) distribution. 
-          
+          This project was created using <mark>Pytorch</mark>. It implements Masked AutoRegressive Flows model for modelling the data distribution of events from LHC. The project allows for sampling new data points from the distribution as well as inferring whether a data point belongs to the background or signal (anomaly) distribution.
+
       - layout: top-middle
         title: Aerial Object Detection
         link: github.com/Ehsan1997/ObjectDetection-FRCNN-YOLO-Retina
-        # link_text: Project Website
         additional_links:
           - title:  Ehsan1997/ObjectDetection-FRCNN-YOLO-Retina
             icon: fab fa-github
             url: https://github.com/Ehsan1997/ObjectDetection-FRCNN-YOLO-Retina
-          # - title:  Github page for project (eg. sproogen/modern-resume-theme)
-          #   icon: fab fa-github
-          #   url: Link to project (eg. sproogen.github.io/modern-resume-theme)
         quote: >
           Detecting Vehicles from satellite images.
         description: | # this will include new lines to allow paragraphs
           This project explores the performance of different object detection models (YOLO-based, RCNN-based and RetinaNet (FPN-Based)) on aerial vehicle detection. "SIMD" dataset was used for this purpose. It was built using <mark>Tensorflow</mark>.
-      
+
       - layout: top-middle
         title: Semantic Segmentation in Medical Imaging
         link: github.com/Ehsan1997/ImageSegmentation-UNET-DeepLab-SegNet
-        # link_text: Project Website
         additional_links:
           - title:  Ehsan1997/ImageSegmentation-UNET-DeepLab-SegNet
             icon: fab fa-github
             url: https://github.com/Ehsan1997/ImageSegmentation-UNET-DeepLab-SegNet
-          # - title:  Github page for project (eg. sproogen/modern-resume-theme)
-          #   icon: fab fa-github
-          #   url: Link to project (eg. sproogen.github.io/modern-resume-theme)
         quote: >
           Nuclear Segmentation in digital microscopic tissues via Deep Learning based Computer Vision techniques.
         description: | # this will include new lines to allow paragraphs
           Using SOTA models in semantic segmentation (DeepLab, SegNet and UNet) nuclear segmentation was carried out. MonuSeg dataset was used. Built using <mark>Tensorflow</mark>.
 
-      
-  - title: Experience # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        title: ML4SCI
-        link: ml4sci.org
-        # link_text: boringcompany.com
-        sub_title: Machine Learning Researcher
-        caption: 2021
-        quote: >
-          Applying Machine Learning in High Energy Physics.
-        description: | # this will include new lines to allow paragraphs
-            Machine Learning has showed potential in various field, thus it only makes sense to apply it for High Energy Physics. During my work here, I applied Machine Learning for various tasks on Large Hadron Collider Dataset.
-      - layout: left
-        title: Freelance Project
-        # link: ml4sci.org
-        # link_text: boringcompany.com
-        sub_title: Machine Learning Researcher
-        caption: 2020
-        quote: >
-          Applying Machine Learning for molecule generation.
-        description: | # this will include new lines to allow paragraphs
-            Generating Molecules using Deep Learning requires knowledge of Generative Modelling and Natural Language Processing. Here, I applied Variational AutoEncoders for generating sequences of atoms that composed a molecule. This also allowed for latent walk, where new molecules could be generated.
-
   - title: Education # Title for the section
     layout: list # Type of content section (list/text)
     content:
       - layout: left
-        title: National University of Sciences and Technology
-        caption: 2015 - 2019
-        sub_title: BE Software Engineering
-        quote: >
-          Ranked # 1 in Pakistan. Worldwide it is ranked at 143 for Computer Science while overall its position is 358.
+        title: National University of Sciences and Technology (NUST)
+        caption: 2019 – 2022
+        sub_title: MS Computer Science · GPA 4.0/4.0 · Gold Medal
         description: | # this will include new lines to allow paragraphs
-          Software Engineering degree is an intensive program where the student is exposed to various real-world problems. Collaboration with various industries is also carried out.
-      
+          Thesis: CLOUD, Clustering Large Online Unsupervised Detections. Metric learning applied to live video streams for vision-based TV analytics.
+
       - layout: left
-        title: National University of Sciences and Technology
-        caption: 2019 - 2021
-        sub_title: MS Computer Science
-        quote: >
-          Ranked # 1 in Pakistan. Worldwide it is ranked at 143 for Computer Science while overall its position is 358.
-        description: | # this will include new lines to allow paragraphs
-          Most of my degree is related to Deep Learning and Computer Vision. My thesis was in Vision based TV Analytics where I used principles from Software Engineering to apply Metric Learning to Live Video Streams from YouTube.
-
-
-
-#   - title: A Little More About Me
-#     layout: text
-#     content: | # this will include new lines to allow paragraphs
-#       Alongside my interests in networks and software engineering some of my other interests and hobbies are:
-#       - Rock climbing
-#       - Gaming
-#       - Knitting
-#       - [Becoming a ninja](https://www.youtube.com/watch?v=vtg4o__aRMg)
-
-#       Look at this cool image  
-#       ![Trees](/modern-resume-theme/images/landscape-trees.jpg "Trees")
+        title: National University of Sciences and Technology (NUST)
+        caption: 2015 – 2019
+        sub_title: BE Software Engineering
 
 # Footer
 footer_show_references: false
-# references_title: References on request (Override references text)
 
 # Build settings
 remote_theme: sproogen/resume-theme
